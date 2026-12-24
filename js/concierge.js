@@ -26,7 +26,6 @@
       copyBrief: "COPY CHARTER BRIEF",
       copied: "BRIEF COPIED ✓",
       briefTitle: "VIP CHARTER BRIEF",
-      newRequest: "Start New Request",
       askDateRoute:
         "What preferred date, route (e.g., Phuket, Phang Nga Bay, Phi Phi, or Bangkok), and guest count are you planning?",
       askGuests: "How many guests will be joining?",
@@ -61,7 +60,6 @@
       copyBrief: "คัดลอกรายละเอียดการจอง",
       copied: "คัดลอกแล้ว ✓",
       briefTitle: "VIP CHARTER BRIEF",
-      newRequest: "เริ่มคำขอใหม่",
       askDateRoute:
         "คุณต้องการเดินทางวันที่เท่าไหร่ เส้นทางใด (เช่น ภูเก็ต อ่าวพังงา เกาะพีพี หรือกรุงเทพฯ) และจำนวนผู้โดยสารกี่ท่านครับ?",
       askGuests: "มีผู้ร่วมเดินทางทั้งหมดกี่ท่านครับ?",
@@ -96,7 +94,6 @@
       copyBrief: "复制 VIP 行程单",
       copied: "已复制 ✓",
       briefTitle: "VIP CHARTER BRIEF",
-      newRequest: "新建咨询",
       askDateRoute:
         "请问您计划的日期、航线/目的地（如普吉岛、攀牙湾、皮皮岛或曼谷）以及同行人数是多少？",
       askGuests: "请问同行共有几位宾客？",
@@ -129,10 +126,10 @@
   };
 
   function detectLang(text) {
-    if (/[฀-๿]/.test(text)) return "th";
-    if (/[一-鿿]/.test(text)) return "zh";
-    if (/[Ѐ-ӿ]/.test(text)) return "ru";
-    if (/[؀-ۿ]/.test(text)) return "ar";
+    if (/[\u0E00-\u0E7F]/.test(text)) return "th";
+    if (/[\u4E00-\u9FFF]/.test(text)) return "zh";
+    if (/[\u0400-\u04FF]/.test(text)) return "ru";
+    if (/[\u0600-\u06FF]/.test(text)) return "ar";
     return null;
   }
 
@@ -145,13 +142,12 @@
   }
 
   function formatRichText(str) {
-    return escapeHtml(str).replace(/**(.+?)**/g, "<strong>$1</strong>");
+    return escapeHtml(str).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   }
 
   function parseDetails(text) {
     const t = text.toLowerCase();
 
-    // Service detection
     if (
       /yacht|boat|catamaran|bilgin|mia kai|monte carlo|mcy|bayc|song of songs|hype 55|mayavee|mahabhetra|เรือ|ยอชต์|游艇/.test(
         t
@@ -166,26 +162,24 @@
       state.lead.service = "VIP Itinerary";
     }
 
-    // Guests detection
-    const guestMatch = text.match(/(d{1,2})s*(guests?|people|pax|persons?|adults?|ท่าน|คน|位|人)/i);
+    const guestMatch = text.match(/(\d{1,2})\s*(guests?|people|pax|persons?|adults?|ท่าน|คน|位|人)/i);
     if (guestMatch) {
       state.lead.guests = guestMatch[1] + " guests";
     }
 
-    // Route / Date detection
     const hasRoute =
       /phuket|phang nga|phi phi|bangkok|hua hin|pattaya|racha|coral|similan|ภูเก็ต|พังงา|พีพี|กรุงเทพ|普吉|攀牙|皮皮|曼谷/i.test(
         text
       );
     const hasDate =
-      /today|tomorrow|tonight|nexts+w+|thiss+w+|monday|tuesday|wednesday|thursday|friday|saturday|sunday|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|d{1,2}[/-]d{1,2}|พรุ่งนี้|ศุกร์|เสาร์|อาทิตย์|明天|周五|周六|周日|下周/i.test(
+      /today|tomorrow|tonight|next\s+\w+|this\s+\w+|monday|tuesday|wednesday|thursday|friday|saturday|sunday|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|\d{1,2}[\/\-]\d{1,2}|พรุ่งนี้|ศุกร์|เสาร์|อาทิตย์|明天|周五|周六|周日|下周/i.test(
         text
       );
     if (hasRoute || hasDate) {
       const cleaned = text
-        .replace(/(d{1,2})s*(guests?|people|pax|persons?|adults?|ท่าน|คน|位|人)/gi, "")
-        .replace(/^[,s]+|[,s]+$/g, "")
-        .replace(/s{2,}/g, " ");
+        .replace(/(\d{1,2})\s*(guests?|people|pax|persons?|adults?|ท่าน|คน|位|人)/gi, "")
+        .replace(/^[,\s]+|[,\s]+$/g, "")
+        .replace(/\s{2,}/g, " ");
       if (cleaned.length >= 3) {
         state.lead.dateRoute = state.lead.dateRoute
           ? state.lead.dateRoute + " · " + cleaned
@@ -193,9 +187,8 @@
       }
     }
 
-    // Contact detection (email, phone/WhatsApp, or explicit name when awaiting contact)
-    const hasEmail = /[a-z0-9._%+-]+@[a-z0-9.-]+.[a-z]{2,}/i.test(text);
-    const hasPhone = /(?:+?d[ds-()]{6,}d)/.test(text);
+    const hasEmail = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i.test(text);
+    const hasPhone = /(?:\+?\d[\d\s\-()]{6,}\d)/.test(text);
     if (hasEmail || hasPhone) {
       state.lead.contact = text.trim();
     } else if (
@@ -226,7 +219,6 @@
       .join("\n");
   }
 
-  // DOM creation
   const root = document.createElement("div");
   root.className = "lc-concierge";
   root.innerHTML = [
@@ -390,7 +382,6 @@
     const c = COPY[state.lang] || COPY.en;
     const lower = userText.toLowerCase();
 
-    // Multilingual greeting acknowledgment for Russian / Arabic
     if (detected === "ru") {
       parseDetails(userText);
       return {
@@ -419,7 +410,6 @@
       lower
     );
 
-    // Assign smart recommended vessel/vehicle note
     if (state.lead.service === "Yacht Charter") {
       const gNum = parseInt(state.lead.guests, 10) || 0;
       if (gNum > 0 && gNum <= 8) {
@@ -439,7 +429,6 @@
       state.lead.vesselNote = "Private Helicopter + MIA KAI / MCY 86' + Chauffeured Mercedes-Maybach";
     }
 
-    // If all 4 key fields collected -> generate VIP Charter Brief card!
     if (state.lead.service && state.lead.dateRoute && state.lead.guests && state.lead.contact) {
       return {
         text:
@@ -452,7 +441,6 @@
       };
     }
 
-    // Service-specific response + next missing question
     let intro = "";
     if (forcedKey === "yacht" || (!state.lead.dateRoute && state.lead.service === "Yacht Charter")) {
       intro = c.yachtIntro;
