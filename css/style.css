@@ -334,9 +334,10 @@ button, input, textarea {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.22) 0%,
-    rgba(0, 0, 0, 0.35) 45%,
-    rgba(0, 0, 0, 0.90) 100%
+    rgba(0, 0, 0, 0.20) 0%,
+    rgba(0, 0, 0, 0.12) 42%,
+    rgba(0, 0, 0, 0.42) 68%,
+    rgba(0, 0, 0, 0.88) 100%
   );
 }
 
@@ -504,7 +505,11 @@ button, input, textarea {
 .service-panel__overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.42);
+  background: radial-gradient(
+    ellipse 68% 48% at 50% 50%,
+    rgba(0, 0, 0, 0.46) 0%,
+    rgba(0, 0, 0, 0.18) 100%
+  );
 }
 
 .service-panel__content {
@@ -609,7 +614,7 @@ button, input, textarea {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.05) 45%,
+    rgba(0, 0, 0, 0) 58%,
     rgba(0, 0, 0, 0.72) 100%
   );
 }
