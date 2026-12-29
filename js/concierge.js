@@ -32,7 +32,7 @@
       askContact:
         "Noted. Please share your name and preferred WhatsApp number or email so our senior concierge can send live availability and tailored rates.",
       yachtIntro:
-        "For private yacht charters out of Phuket, our flagship vessels include **MIA KAI (Bilgin 98 · 97 ft)** and **Monte Carlo Yacht 86' (BAYC ASIA — 4 cabins, up to 8 overnight / 20 day guests)**, alongside **Song of Songs**, **Hype 55**, **Mayavee**, **Mahabhetra**, and luxury catamarans for Phang Nga Bay & Phi Phi Islands.",
+        "For private yacht charters out of Phuket, the fleet includes **Mia Kai**, **MCY 86 (BAYC Asia)**, **Song of Songs**, classic yachts, motor yachts, catamarans, and day boats. Every yacht is **price on request**. Tell me the yacht or the route and I will arrange a quote.",
       aviationIntro:
         "We arrange private helicopter charters and direct island transfers across **Phuket, Bangkok, Hua Hin, and Pattaya**, coordinated door-to-door with your villa, resort, or yacht.",
       carsIntro:
@@ -66,7 +66,7 @@
       askContact:
         "รับทราบครับ รบกวนแจ้งชื่อและเบอร์ WhatsApp หรืออีเมล เพื่อให้ทีมคอนเซียร์จส่งตารางเรือว่างและราคาพิเศษให้ทันทีครับ",
       yachtIntro:
-        "สำหรับเรือยอชต์ส่วนตัวในภูเก็ต เรามีเรือระดับเรือธง **MIA KAI (Bilgin 98 · 97 ฟุต)** และ **Monte Carlo Yacht 86' (BAYC ASIA — 4 ห้องนอน รับได้สูงสุด 8 ท่านค้างคืน / 20 ท่านแบบไปเช้าเย็นกลับ)** รวมถึง **Song of Songs**, **Hype 55**, **Mayavee**, **Mahabhetra** และเรือคาตามารันสุดหรูสำหรับอ่าวพังงาและเกาะพีพีครับ",
+        "สำหรับเรือยอชต์ส่วนตัวในภูเก็ต เรามี **Mia Kai**, **MCY 86 (BAYC Asia)**, **Song of Songs** เรือคลาสสิก มอเตอร์ยอชต์ คาตามารัน และเรือเดย์โบท ทุกกลำเป็นราคาตามคำขอ แจ้งชื่อเรือหรือเส้นทาง แล้วเราจะจัดใบเสนอราคาให้ครับ",
       aviationIntro:
         "เราให้บริการเช่าเฮลิคอปเตอร์ส่วนตัวและรับส่งระหว่างเกาะ ครอบคลุม **ภูเก็ต กรุงเทพฯ หัวหิน และพัทยา** พร้อมประสานงานต่อถึงวิลล่าหรือเรือยอชต์ครับ",
       carsIntro:
@@ -74,7 +74,7 @@
       vipIntro:
         "ทีมคอนเซียร์จของเราจัดทริป **VIP Itinerary** แบบครบวงจร ผสานเฮลิคอปเตอร์ส่วนตัว เรือยอชต์ **MIA KAI (Bilgin 98)** หรือ **MCY 86' (BAYC ASIA)** และรถ **Mercedes-Maybach** พร้อมคนขับครับ",
       pricingNote:
-        "ราคาขึ้นอยู่กับรุ่นเรือ ช่วงฤดูกาล และระยะเวลาเดินทาง (ครึ่งวัน เต็มวัน หรือค้างคืน) ",
+        "ราคาเสนอเป็นรายลำ กรุณาแจ้งชื่อเรือหรือเส้นทาง แล้วเราจะจัดทำใบเสนอราคาให้ ",
     },
     zh: {
       launcher: "AI CONCIERGE",
@@ -100,7 +100,7 @@
       askContact:
         "已为您记录。请留下您的姓名以及 WhatsApp 号码或电子邮箱，我们的资深礼宾团队将立即为您提供实时档期与专属报价。",
       yachtIntro:
-        "普吉岛私人游艇旗舰阵容包括 **MIA KAI (Bilgin 98 · 97英尺)** 与 **Monte Carlo Yacht 86' (BAYC ASIA — 4间客舱，过夜最多8位 / 日间航行最多20位宾客)**，以及 **Song of Songs**、**Hype 55**、**Mayavee**、**Mahabhetra** 与豪华双体船，畅游攀牙湾与皮皮岛。",
+        "普吉岛私人游艇包括 **Mia Kai**、**MCY 86 (BAYC Asia)**、**Song of Songs**，以及经典游艇、动力艇、双体船与日间船。所有游艇均为按需报价。告诉我船名或航线，我们会为您安排报价。",
       aviationIntro:
         "我们提供覆盖 **普吉岛、曼谷、华欣及芭堤雅** 的私人直升机包机与海岛直飞接驳服务，无缝衔接您的别墅、度假村或游艇。",
       carsIntro:
@@ -108,7 +108,7 @@
       vipIntro:
         "我们的资深礼宾团队可为您一站式统筹 **VIP 定制行程**，完美衔接私人直升机、**MIA KAI (Bilgin 98)** 或 **MCY 86' (BAYC ASIA)** 游艇包船及迈巴赫专车。",
       pricingNote:
-        "所有包船及专享服务均根据船型、季节及航程时长（半日、全日或过夜）提供一对一私密报价。",
+        "所有游艇均为按需报价。请告知船名或航线，我们会安排报价。",
     },
   };
 
@@ -147,9 +147,17 @@
 
   function parseDetails(text) {
     const t = text.toLowerCase();
+    const fleetHit = (window.LC_FLEET || []).find(function (v) {
+      return v.name && t.indexOf(String(v.name).toLowerCase()) !== -1;
+    });
+    if (fleetHit) {
+      state.lead.service = "Yacht Charter";
+      state.lead.vesselNote = fleetHit.name + (fleetHit.model ? " · " + fleetHit.model : "");
+    }
 
     if (
-      /yacht|boat|catamaran|bilgin|mia kai|monte carlo|mcy|bayc|song of songs|hype 55|mayavee|mahabhetra|เรือ|ยอชต์|游艇/.test(
+      fleetHit ||
+      /yacht|boat|catamaran|bilgin|mia kai|monte carlo|mcy|bayc|song of songs|hype 55|mayavee|maha bhetra|package|itinerary|เรือ|ยอชต์|游艇/.test(
         t
       )
     ) {

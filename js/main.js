@@ -165,6 +165,12 @@
   /* 7. Contact Form (Client-side confirmation) */
   const contactForm = document.querySelector('[data-contact-form]');
   if (contactForm) {
+    const params = new URLSearchParams(window.location.search);
+    const inquiry = (params.get('inquiry') || '').trim();
+    const message = contactForm.querySelector('[name="message"]');
+    if (inquiry && message && !message.value) {
+      message.value = 'I would like to inquire about ' + inquiry + '. Please send a quote.';
+    }
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const status = contactForm.querySelector('.contact-form__status');
