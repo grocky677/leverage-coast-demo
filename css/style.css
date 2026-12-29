@@ -1737,6 +1737,16 @@ button, input, textarea {
   margin: 0;
 }
 
+.lc-msg a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.lc-concierge.is-nav-open {
+  display: none;
+}
+
 .lc-msg--bot {
   align-self: flex-start;
   background: #141414;
