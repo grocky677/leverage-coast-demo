@@ -2042,9 +2042,16 @@ button, input, textarea {
 .dest-guide__img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   background: #050505;
+}
+
+/* Prefer full-bleed cover; fall back to contain only when the asset is clearly portrait. */
+.fleet-card__media img.is-portrait,
+.yacht-show__slide img.is-portrait,
+.dest-guide__img.is-portrait {
+  object-fit: contain;
 }
 
 .fleet-card__body {
@@ -2249,13 +2256,31 @@ button, input, textarea {
 }
 
 @media (max-width: 809px) {
+  .sub-hero--short {
+    height: 58svh;
+    min-height: 360px;
+    max-height: 480px;
+  }
+
   .fleet-page,
   .yacht-detail {
-    padding: 48px 20px 160px;
+    /* Keep filters, specs and CTAs clear of the WhatsApp + concierge stack. */
+    padding: 40px 20px 176px;
+    padding-right: 92px;
   }
 
   .editorial-page {
-    padding: 112px 20px 160px;
+    padding: 112px 20px 176px;
+    padding-right: 92px;
+  }
+
+  .fleet-toolbar {
+    padding-right: 0;
+    margin-bottom: 28px;
+  }
+
+  .fleet-toolbar select {
+    max-width: 100%;
   }
 
   .fleet-grid,
@@ -2268,6 +2293,11 @@ button, input, textarea {
   .yacht-detail__title,
   .editorial-page h1 {
     font-size: 32px;
+  }
+
+  .yacht-detail__intro {
+    margin-top: 84px;
+    padding-inline: 4px;
   }
 
   .yacht-show__stage {

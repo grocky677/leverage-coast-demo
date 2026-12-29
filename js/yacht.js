@@ -1,6 +1,23 @@
 (function () {
   'use strict';
 
+  function markPortraitImages(root) {
+    (root || document).querySelectorAll(
+      '.fleet-card__media img, .yacht-show__slide img, .dest-guide__img'
+    ).forEach(function (img) {
+      function apply() {
+        if (img.naturalWidth && img.naturalHeight && img.naturalHeight > img.naturalWidth * 1.05) {
+          img.classList.add('is-portrait');
+        } else {
+          img.classList.remove('is-portrait');
+        }
+      }
+      if (img.complete) apply();
+      else img.addEventListener('load', apply);
+    });
+  }
+  markPortraitImages(document);
+
   document.querySelectorAll('[data-yacht-show]').forEach(function (show) {
     var slides = Array.prototype.slice.call(show.querySelectorAll('.yacht-show__slide'));
     var counter = show.querySelector('[data-show-counter]');
@@ -14,9 +31,26 @@
       return String(n).padStart(2, '0');
     }
 
+    function ensureLoaded(slide) {
+      var img = slide.querySelector('img');
+      if (!img) return;
+      if (img.getAttribute('loading') === 'lazy') {
+        img.setAttribute('loading', 'eager');
+      }
+      var src = img.getAttribute('src');
+      if (src && !img.complete) {
+        // Force the browser to fetch now when the slide becomes active.
+        img.setAttribute('src', src);
+      }
+    }
+
     function render() {
       slides.forEach(function (slide, i) {
-        slide.classList.toggle('is-active', i === index);
+        var active = i === index;
+        slide.classList.toggle('is-active', active);
+        if (active) ensureLoaded(slide);
+        // Prefetch the next slide so autoplay does not flash empty.
+        if (i === (index + 1) % slides.length) ensureLoaded(slide);
       });
       if (counter) counter.textContent = pad(index + 1) + ' / ' + pad(slides.length);
     }
