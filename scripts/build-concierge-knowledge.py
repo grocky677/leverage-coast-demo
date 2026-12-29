@@ -78,6 +78,12 @@ def words_to_numbers(text: str) -> str:
     )
 
 
+def digits_in_text(text: str | None) -> str | None:
+    if text is None:
+        return None
+    return words_to_numbers(text)
+
+
 def parse_guest_capacity(raw: str | None) -> dict:
     if not raw:
         return {"raw": None, "min": None, "max": None}
@@ -137,14 +143,14 @@ def parse_yacht(path: Path) -> dict:
     name = first(r'<h1 class="yacht-detail__title">(.*?)</h1>', text) or path.stem
     group = first(r'<p class="fleet-card__type">(.*?)</p>', text) or ""
     model = first(r'<p class="yacht-detail__model">(.*?)</p>', text) or ""
-    specs = clean_public_text(first(r'data-specs>(.*?)</p>', text, re.S) or "") or ""
+    specs = digits_in_text(clean_public_text(first(r'data-specs>(.*?)</p>', text, re.S) or "") or "") or ""
     facts = {
-        unescape(k): clean_public_text(unescape(v)) or unescape(v)
+        unescape(k): digits_in_text(clean_public_text(unescape(v)) or unescape(v)) or unescape(v)
         for k, v in re.findall(
             r'<dt>(.*?)</dt><dd data-fact=".*?">(.*?)</dd>', text, re.S
         )
     }
-    durations = all_items(
+    durations = [digits_in_text(x) or x for x in all_items(
         first(
             r"<h2>Charter durations</h2>\s*<ul class=\"yacht-list\">(.*?)</ul>",
             text,
@@ -155,12 +161,12 @@ def parse_yacht(path: Path) -> dict:
             text,
             re.S,
         ).group(1)
-    )
+    )]
     included_m = re.search(
         r'<h2>Included</h2><ul class="yacht-list">(.*?)</ul>', text, re.S
     )
-    included = all_items(included_m.group(1) if included_m else None)
-    note = first(r'class="yacht-note">(.*?)</p>', text)
+    included = [digits_in_text(x) or x for x in all_items(included_m.group(1) if included_m else None)]
+    note = digits_in_text(first(r'class="yacht-note">(.*?)</p>', text))
     inquiry = first(r'href="(/contact\?inquiry=[^"]+)"', text) or (
         "/contact?inquiry=" + name.replace(" ", "%20")
     )
@@ -270,7 +276,7 @@ def parse_packages(path: Path) -> dict:
                 href = first(r'href="(/yachts/[^"]+)"', card)
                 title = first(r"<h3>(.*?)</h3>", card, re.S)
                 paras = [unescape(p) for p in re.findall(r"<p>(.*?)</p>", card, re.S)]
-                desc = next((p for p in paras if p.lower() != "price on request"), "")
+                desc = digits_in_text(next((p for p in paras if p.lower() != "price on request"), "")) or ""
                 sections[current].append(
                     {
                         "name": title,

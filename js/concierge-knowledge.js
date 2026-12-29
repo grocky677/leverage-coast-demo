@@ -533,10 +533,10 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Type": "sailing catamaran",
         "Crew": "captain and crew",
-        "Sun nets": "six, forward",
+        "Sun nets": "6, forward",
         "Day capacity": "up to 50 (guest bands 1-30, 31-40 and 41-50)"
       },
-      "specs": "Type sailing catamaran. Crew captain and crew. Sun nets six, forward. Rates are by guest bands 1-30, 31-40 and 41-50, so day capacity reaches 50 on the rates sheet.",
+      "specs": "Type sailing catamaran. Crew captain and crew. Sun nets 6, forward. Rates are by guest bands 1-30, 31-40 and 41-50, so day capacity reaches 50 on the rates sheet.",
       "durations": [
         "Sunset cruise",
         "Half day",
@@ -911,10 +911,10 @@ window.LC_KNOWLEDGE = {
         "Cabins": "2",
         "Guests day charter": "up to 20",
         "Guests": "Koh Phi Phi 15 maximum",
-        "Crew": "three",
+        "Crew": "3",
         "Home port": "Chalong Pier, Phuket"
       },
-      "specs": "Builder Stealth Catamaran. Type power catamaran. Construction carbon composite. Length overall 12.6 m. Beam 5.8 m. Engines 2 x 100 hp Suzuki. Cruising speed 17 knots. Cabins 2. Guests day charter up to 20. Guests Koh Phi Phi 15 maximum. Crew three. Home port Chalong Pier, Phuket. Draft, fuel and water capacity are confirmed with operations on request.",
+      "specs": "Builder Stealth Catamaran. Type power catamaran. Construction carbon composite. Length overall 12.6 m. Beam 5.8 m. Engines 2 x 100 hp Suzuki. Cruising speed 17 knots. Cabins 2. Guests day charter up to 20. Guests Koh Phi Phi 15 maximum. Crew 3. Home port Chalong Pier, Phuket. Draft, fuel and water capacity are confirmed with operations on request.",
       "durations": [
         "Half day",
         "Full day"
@@ -972,31 +972,31 @@ window.LC_KNOWLEDGE = {
         "Draft": "1.1 m",
         "Engines": "2 x Volvo IPS",
         "Cruising speed": "18 knots",
-        "Cabins": "three",
-        "Crew": "three",
-        "Guests day charter": "ten guests",
+        "Cabins": "3",
+        "Crew": "3",
+        "Guests day charter": "10 guests",
         "Home port": "Phuket Yacht Haven Marina"
       },
-      "specs": "Builder Fountaine Pajot. Model MY 40. Year of build 2023. Type power catamaran. Length overall 12.2 m. Beam 6.0 m. Draft 1.1 m. Engines 2 x Volvo IPS. Cruising speed 18 knots. Cabins three. Crew three. Day charter capacity ten guests. Home port Phuket Yacht Haven Marina.",
+      "specs": "Builder Fountaine Pajot. Model MY 40. Year of build 2023. Type power catamaran. Length overall 12.2 m. Beam 6.0 m. Draft 1.1 m. Engines 2 x Volvo IPS. Cruising speed 18 knots. Cabins 3. Crew 3. Day charter capacity 10 guests. Home port Phuket Yacht Haven Marina.",
       "durations": [
         "Sunset cruise",
         "Half day",
         "Full day"
       ],
       "included": [
-        "Rates are per charter, for the vessel with a crew of three and up to ten guests, and include VAT at seven percent."
+        "Rates are per charter, for the vessel with a crew of 3 and up to 10 guests, and include VAT at 7 percent."
       ],
       "note": null,
       "length": "12.2 m",
       "lengthM": 12.2,
       "type": "power catamaran",
       "homePort": "Phuket Yacht Haven Marina",
-      "cabins": "three",
+      "cabins": "3",
       "cabinCount": 3,
       "hasCabins": true,
       "overnight": false,
       "guestsDay": {
-        "raw": "ten guests",
+        "raw": "10 guests",
         "min": 10,
         "max": 10
       },
@@ -1582,7 +1582,7 @@ window.LC_KNOWLEDGE = {
         "Overnight"
       ],
       "included": [
-        "Rates are per charter for up to ten guests, and include VAT and all taxes."
+        "Rates are per charter for up to 10 guests, and include VAT and all taxes."
       ],
       "note": null,
       "length": "16.19 m",
@@ -2036,7 +2036,7 @@ window.LC_KNOWLEDGE = {
         "Crew": "7",
         "Home port": "Embarkation Ao Po Marina, Phuket"
       },
-      "specs": "Length 96.9 ft / 29.5 m. Beam 21.4 ft / 6.5 m. Displacement 90 tons. Built 2007. Refit 2016. Maximum speed 15 knots. Cabins 4. Guests overnight 8. Guests day charter 22. Crew 7. Embarkation Ao Po Marina, Phuket. Cover: 96.9 ft motor yacht, four cabins, eight guests overnight, crew of seven.",
+      "specs": "Length 96.9 ft / 29.5 m. Beam 21.4 ft / 6.5 m. Displacement 90 tons. Built 2007. Refit 2016. Maximum speed 15 knots. Cabins 4. Guests overnight 8. Guests day charter 22. Crew 7. Embarkation Ao Po Marina, Phuket. Cover: 96.9 ft motor yacht, 4 cabins, 8 guests overnight, crew of 7.",
       "durations": [
         "Full day",
         "Overnight"
@@ -2102,7 +2102,7 @@ window.LC_KNOWLEDGE = {
         "Crew": "3",
         "Home port": "Ao Po Grand Marina"
       },
-      "specs": "Builder Nautitech. Model Open 40. Type sailing catamaran. Year built 2016. Length overall 11.98 m. Beam 6.91 m. Draft 1.35 m. Engines 2 x 30 hp. Cruising speed 7 knots. Cabins 4 (3 guest, 1 crew). Guest berths 6. Bathrooms 2. Crew 3. Home port Ao Po Grand Marina. Text: six guests overnight in three cabins. Up to fourteen guests on a day charter.",
+      "specs": "Builder Nautitech. Model Open 40. Type sailing catamaran. Year built 2016. Length overall 11.98 m. Beam 6.91 m. Draft 1.35 m. Engines 2 x 30 hp. Cruising speed 7 knots. Cabins 4 (3 guest, 1 crew). Guest berths 6. Bathrooms 2. Crew 3. Home port Ao Po Grand Marina. Text: 6 guests overnight in 3 cabins. Up to 14 guests on a day charter.",
       "durations": [
         "Full day",
         "Overnight"
@@ -2602,10 +2602,10 @@ window.LC_KNOWLEDGE = {
         "Type": "motor yacht",
         "Engines": "2 x MAN V8, 1,200 hp",
         "Cruising speed": "20-28 knots",
-        "Cabins": "three",
+        "Cabins": "3",
         "Home port": "Royal Phuket Marina"
       },
-      "specs": "Length 20.32 m. Beam 5.08 m. Draft 2.11 m. Type motor yacht. Engines 2 x MAN V8, 1,200 hp. Speed 20-28 knots. Cabins three. Home port Royal Phuket Marina.",
+      "specs": "Length 20.32 m. Beam 5.08 m. Draft 2.11 m. Type motor yacht. Engines 2 x MAN V8, 1,200 hp. Speed 20-28 knots. Cabins 3. Home port Royal Phuket Marina.",
       "durations": [
         "Half day",
         "Full day",
@@ -2618,7 +2618,7 @@ window.LC_KNOWLEDGE = {
       "lengthM": 20.32,
       "type": "motor yacht",
       "homePort": "Royal Phuket Marina",
-      "cabins": "three",
+      "cabins": "3",
       "cabinCount": 3,
       "hasCabins": true,
       "overnight": true,
@@ -2667,12 +2667,12 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "20 knots",
         "Cabins": "4",
         "Guests overnight": "8",
-        "Guests": "from three nights 6",
+        "Guests": "from 3 nights 6",
         "Guests day charter": "15",
         "Crew": "3 to 4",
         "Home port": "Royal Phuket Marina"
       },
-      "specs": "Builder Princess Yachts. Model S72. Year 2025. Type sportbridge motor yacht. Length overall 23.09 m. Beam 5.52 m. Draft 1.72 m. Cruising speed 20 knots. Cabins 4. Guests overnight 8. Guests from three nights 6. Guests day charter 15. Crew 3 to 4. Home marina Royal Phuket Marina. A cabin is given over to the crew on charters of three nights and longer.",
+      "specs": "Builder Princess Yachts. Model S72. Year 2025. Type sportbridge motor yacht. Length overall 23.09 m. Beam 5.52 m. Draft 1.72 m. Cruising speed 20 knots. Cabins 4. Guests overnight 8. Guests from 3 nights 6. Guests day charter 15. Crew 3 to 4. Home marina Royal Phuket Marina. A cabin is given over to the crew on charters of 3 nights and longer.",
       "durations": [
         "Half day",
         "Full day",
@@ -2700,7 +2700,7 @@ window.LC_KNOWLEDGE = {
         "max": 8
       },
       "guests": {
-        "raw": "from three nights 6",
+        "raw": "from 3 nights 6",
         "min": 3,
         "max": 3
       },
@@ -3551,11 +3551,11 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "10 knots",
         "Maximum speed": "15 knots",
         "Range": "2,000+ nautical miles",
-        "Cabins": "six",
-        "Guests overnight": "twelve",
+        "Cabins": "6",
+        "Guests overnight": "12",
         "Home port": "Phuket, Thailand"
       },
-      "specs": "Builder Heysea Yachts. Year 2022. Type motor yacht. Length overall 42.27 m. Beam 8.50 m. Draft 1.97 m. Engines 2 x Caterpillar C-32. Cruising speed 10 knots. Maximum speed 15 knots. Range 2,000+ nautical miles. Cabins six. Guests overnight twelve. Home port Phuket, Thailand.",
+      "specs": "Builder Heysea Yachts. Year 2022. Type motor yacht. Length overall 42.27 m. Beam 8.50 m. Draft 1.97 m. Engines 2 x Caterpillar C-32. Cruising speed 10 knots. Maximum speed 15 knots. Range 2,000+ nautical miles. Cabins 6. Guests overnight 12. Home port Phuket, Thailand.",
       "durations": [
         "Full day",
         "Overnight",
@@ -3567,7 +3567,7 @@ window.LC_KNOWLEDGE = {
       "lengthM": 42.27,
       "type": "motor yacht",
       "homePort": "Phuket, Thailand",
-      "cabins": "six",
+      "cabins": "6",
       "cabinCount": 6,
       "hasCabins": true,
       "overnight": true,
@@ -3577,7 +3577,7 @@ window.LC_KNOWLEDGE = {
         "max": null
       },
       "guestsOvernight": {
-        "raw": "twelve",
+        "raw": "12",
         "min": 12,
         "max": 12
       },
@@ -3594,7 +3594,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 brochure lists guests overnight twelve."
+          "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 brochure lists guests overnight 12."
         },
         {
           "collection": "signature",
@@ -3945,7 +3945,7 @@ window.LC_KNOWLEDGE = {
       {
         "name": "Song of Songs",
         "href": "/yachts/song-of-songs.html",
-        "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 brochure lists guests overnight twelve.",
+        "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 brochure lists guests overnight 12.",
         "price": "Price on request"
       },
       {

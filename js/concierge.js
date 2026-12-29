@@ -161,6 +161,10 @@
     );
   }
 
+  function digitsInAnswer(text) {
+    return wordsToNumbers(String(text || ""));
+  }
+
   function normalize(text) {
     return wordsToNumbers(String(text || ""))
       .toLowerCase()
@@ -549,10 +553,10 @@
 
   function guestSummary(v) {
     var bits = [];
-    if (v.facts && v.facts["Guests day charter"]) bits.push(v.facts["Guests day charter"] + " day");
-    if (v.facts && v.facts["Guests overnight"]) bits.push(v.facts["Guests overnight"] + " overnight");
-    if (!bits.length && v.facts && v.facts.Guests) bits.push(v.facts.Guests);
-    if (!bits.length && v.berths) bits.push(v.berths + " berths");
+    if (v.facts && v.facts["Guests day charter"]) bits.push(digitsInAnswer(v.facts["Guests day charter"]) + " day");
+    if (v.facts && v.facts["Guests overnight"]) bits.push(digitsInAnswer(v.facts["Guests overnight"]) + " overnight");
+    if (!bits.length && v.facts && v.facts.Guests) bits.push(digitsInAnswer(v.facts.Guests));
+    if (!bits.length && v.berths) bits.push(digitsInAnswer(v.berths) + " berths");
     return bits.join(", ") || "guest count confirmed on enquiry";
   }
 
@@ -561,7 +565,7 @@
     if (v.model) bits.push(v.model);
     if (v.length) bits.push(v.length);
     bits.push(guestSummary(v));
-    if (v.cabins) bits.push(v.cabins + (String(v.cabins).toLowerCase().indexOf("cabin") === -1 ? " cabins" : ""));
+    if (v.cabins) bits.push(digitsInAnswer(v.cabins) + (String(v.cabins).toLowerCase().indexOf("cabin") === -1 ? " cabins" : ""));
     return bits.join(" · ");
   }
 
@@ -601,14 +605,14 @@
     var facts = v.facts || {};
     var order = ["Type", "Length", "Guests day charter", "Guests overnight", "Guests", "Cabins", "Berths", "Crew", "Cruising speed", "Home port", "Year", "Builder"];
     order.forEach(function (k) {
-      if (facts[k]) lines.push(k + ": " + facts[k] + ".");
+      if (facts[k]) lines.push(k + ": " + digitsInAnswer(facts[k]) + ".");
     });
-    if (v.durations && v.durations.length) lines.push("Charter durations listed: " + v.durations.join(", ") + ".");
-    if (v.included && v.included.length) lines.push("Listed inclusions: " + v.included.join("; ") + ".");
-    if (v.note) lines.push(v.note);
+    if (v.durations && v.durations.length) lines.push("Charter durations listed: " + digitsInAnswer(v.durations.join(", ")) + ".");
+    if (v.included && v.included.length) lines.push("Listed inclusions: " + digitsInAnswer(v.included.join("; ")) + ".");
+    if (v.note) lines.push(digitsInAnswer(v.note));
     if (v.packageNotes && v.packageNotes.length) {
       v.packageNotes.forEach(function (p) {
-        if (p.summary) lines.push((p.collection === "signature" ? "Signature" : "Best Sellers") + " note: " + p.summary);
+        if (p.summary) lines.push((p.collection === "signature" ? "Signature" : "Best Sellers") + " note: " + digitsInAnswer(p.summary));
       });
     }
     lines.push(priceLine());

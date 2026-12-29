@@ -167,9 +167,7 @@ async function runViewport(browser, base, viewport, knowledge) {
     },
     {
       q: "tell me about Song of Songs",
-      check: (a) => includesAll(a, ["Song of Songs", "42.27", "price on request"]) && /\/yachts\/song-of-songs\.html/.test(a) === false
-        ? a.toLowerCase().includes("song of songs") && (a.includes("twelve") || a.includes("12") || a.includes("six") || a.includes("6"))
-        : true,
+      check: (a) => includesAll(a, ["Song of Songs", "42.27", "price on request"]) && /\b6\b/.test(a) && /\b12\b/.test(a) && !/\bsix\b/i.test(a) && !/\btwelve\b/i.test(a),
     },
     {
       q: "what's the biggest yacht?",
@@ -327,7 +325,7 @@ async function runViewport(browser, base, viewport, knowledge) {
   record(
     "follow-up: how many cabins? (after Song of Songs)",
     follow,
-    /Song of Songs/i.test(follow) && (/six/i.test(follow) || /6/.test(follow)),
+    /Song of Songs/i.test(follow) && /\b6\b/.test(follow) && /\b12\b/.test(follow) && !/\bsix\b/i.test(follow) && !/\btwelve\b/i.test(follow),
     "uses conversation context"
   );
 
