@@ -70,7 +70,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Riva Dolcevita. Best Sellers lists 22.0 m, 12 guests, 3 cabins, 17 kn. The 2026 brochure lists length overall 21.34 m / 70 ft, 6 guests overnight and 16 guests day charter."
+          "summary": "Riva Dolcevita. Best Sellers lists 22.0 m, 12 guests, 3 cabins, 17 kn. The 2026 specifications list length overall 21.34 m / 70 ft, 6 guests overnight and 16 guests day charter."
         }
       ]
     },
@@ -138,7 +138,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Classic Ketch, 29.0 m, 3 cabins, 8 kn. Best Sellers lists 10 guests. The 2026 brochure lists 7 guests overnight."
+          "summary": "Classic Ketch, 29.0 m, 3 cabins, 8 kn. Best Sellers lists 10 guests. The 2026 specifications list 7 guests overnight."
         },
         {
           "collection": "signature",
@@ -166,7 +166,7 @@ window.LC_KNOWLEDGE = {
         "Draft": "0.85 m",
         "Engines": "2 x 300 hp Mercury",
         "Cruising speed": "25 knots",
-        "Cabins": "Cabin 1",
+        "Cabins": "1",
         "Crew": "2",
         "Guests day charter": "6",
         "Home port": "Royal Phuket Marina"
@@ -183,7 +183,7 @@ window.LC_KNOWLEDGE = {
       "lengthM": 11.5,
       "type": "",
       "homePort": "Royal Phuket Marina",
-      "cabins": "Cabin 1",
+      "cabins": "1",
       "cabinCount": 1,
       "hasCabins": true,
       "overnight": false,
@@ -344,14 +344,14 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Lagoon",
         "Model": "420",
-        "Year": "Build / refit 2015",
+        "Year": "2015",
         "Length": "12.6 m",
         "Beam": "7.49 m",
         "Draft": "1.27 m",
         "Cruising speed": "10 to 12 knots",
         "Cabins": "4",
         "Guests day charter": "25",
-        "Home port": "Embarkation Chalong Pier, Phuket"
+        "Home port": "Chalong Pier, Phuket"
       },
       "specs": "Builder Lagoon. Model 420. Build / refit 2015. Length overall 12.6 m. Beam 7.49 m. Draft 1.27 m. Cruising speed 10 to 12 knots. Cabins 4. Day charter guests 25. Embarkation Chalong Pier, Phuket.",
       "durations": [
@@ -364,7 +364,7 @@ window.LC_KNOWLEDGE = {
       "length": "12.6 m",
       "lengthM": 12.6,
       "type": "",
-      "homePort": "Embarkation Chalong Pier, Phuket",
+      "homePort": "Chalong Pier, Phuket",
       "cabins": "4",
       "cabinCount": 4,
       "hasCabins": true,
@@ -536,7 +536,7 @@ window.LC_KNOWLEDGE = {
         "Sun nets": "6, forward",
         "Day capacity": "up to 50 (guest bands 1-30, 31-40 and 41-50)"
       },
-      "specs": "Type sailing catamaran. Crew captain and crew. Sun nets 6, forward. Rates are by guest bands 1-30, 31-40 and 41-50, so day capacity reaches 50 on the rates sheet.",
+      "specs": "Type sailing catamaran. Crew captain and crew. Sun nets 6, forward. Rates are by guest bands 1-30, 31-40 and 41-50, so day capacity reaches 50.",
       "durations": [
         "Sunset cruise",
         "Half day",
@@ -575,18 +575,18 @@ window.LC_KNOWLEDGE = {
     },
     {
       "slug": "bluewings",
-      "name": "Bluewings",
+      "name": "Blue Wings",
       "aliases": [
-        "Bluewings",
+        "Blue Wings",
         "Lagoon 440",
         "bluewings"
       ],
       "group": "Catamarans & Sailing",
       "model": "Lagoon 440",
       "href": "/yachts/bluewings.html",
-      "inquiryHref": "/contact?inquiry=Bluewings",
+      "inquiryHref": "/contact?inquiry=Blue%20Wings",
       "facts": {
-        "Builder": "and model Lagoon 440",
+        "Builder": "Lagoon 440",
         "Type": "sailing catamaran",
         "Length": "13.61 m",
         "Beam": "7.70 m",
@@ -594,7 +594,7 @@ window.LC_KNOWLEDGE = {
         "Cabins": "4",
         "Guests day charter": "25"
       },
-      "specs": "Builder and model Lagoon 440. Type sailing catamaran. Length overall 13.61 m. Beam 7.70 m. Cruising speed 8-10 knots. Cabins 4. Guests day charter 25.",
+      "specs": "Model Lagoon 440. Type sailing catamaran. Length overall 13.61 m. Beam 7.70 m. Cruising speed 8-10 knots. Cabins 4. Guests day charter 25.",
       "durations": [
         "Sunset cruise",
         "Half day",
@@ -707,7 +707,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Cranchi%2058%20%28Scenery%29",
       "facts": {
         "Model": "Cranchi 58 Fly",
-        "Year": "built 2016",
+        "Year": "2016",
         "Refit": "2025",
         "Length": "17.67 m / 58 ft",
         "Beam": "4.80 m",
@@ -721,7 +721,7 @@ window.LC_KNOWLEDGE = {
         "Guests day charter": "18",
         "Crew": "4"
       },
-      "specs": "Brochure names the yacht Scenery. Model Cranchi 58 Fly. Year built 2016. Refit 2025. Length overall 17.67 m / 58 ft. Beam 4.80 m. Draft 1.48 m. Engines 2 x 725 hp Volvo IPS. Cruising speed 16 knots. Cabins 3. Berths 6. Bathrooms 2. Guests overnight 6. Guests day charter 18. Crew 4.",
+      "specs": "The yacht is named Scenery. Model Cranchi 58 Fly. Year built 2016. Refit 2025. Length overall 17.67 m / 58 ft. Beam 4.80 m. Draft 1.48 m. Engines 2 x 725 hp Volvo IPS. Cruising speed 16 knots. Cabins 3. Berths 6. Bathrooms 2. Guests overnight 6. Guests day charter 18. Crew 4.",
       "durations": [
         "Full day",
         "Overnight"
@@ -762,27 +762,27 @@ window.LC_KNOWLEDGE = {
       "name": "De Antonio",
       "aliases": [
         "De Antonio",
-        "De Antonio D50 Coupe",
+        "De Antonio D50 Coupé",
         "de antonio"
       ],
       "group": "Speedboats & Power Boats",
-      "model": "De Antonio D50 Coupe",
+      "model": "De Antonio D50 Coupé",
       "href": "/yachts/de-antonio.html",
       "inquiryHref": "/contact?inquiry=De%20Antonio",
       "facts": {
         "Builder": "De Antonio Yachts",
-        "Model": "D50 Coupe",
-        "Year": "Build 2024",
+        "Model": "D50 Coupé",
+        "Year": "2024",
         "Length": "15.5 m",
         "Beam": "4.4 m",
         "Draft": "0.80 m",
         "Cruising speed": "30 knots",
-        "Maximum speed": "Top speed 50 knots",
+        "Maximum speed": "50 knots",
         "Cabins": "2",
         "Guests overnight": "4",
         "Guests day charter": "12"
       },
-      "specs": "Builder De Antonio Yachts. Model D50 Coupe. Build 2024. Length overall 15.5 m. Beam 4.4 m. Draft 0.80 m. Cruising speed 30 knots. Top speed 50 knots. Cabins 2. Overnight guests 4. Day charter guests 12.",
+      "specs": "Builder De Antonio Yachts. Model D50 Coupé. Build 2024. Length overall 15.5 m. Beam 4.4 m. Draft 0.80 m. Cruising speed 30 knots. Top speed 50 knots. Cabins 2. Overnight guests 4. Day charter guests 12.",
       "durations": [
         "Half day",
         "Full day",
@@ -834,7 +834,7 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Astondoa",
         "Model": "102 GLX",
-        "Year": "Build 2004",
+        "Year": "2004",
         "Refit": "2021",
         "Type": "motor yacht",
         "Length": "31.45 m",
@@ -885,7 +885,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Astondoa 102. Best Sellers lists 31.8 m, 16 guests, 4 cabins, 12 kn. The 2026 brochure lists length overall 31.45 m, 10 guests overnight and 30 guests day charter."
+          "summary": "Astondoa 102. Best Sellers lists 31.8 m, 16 guests, 4 cabins, 12 kn. The 2026 specifications list length overall 31.45 m, 10 guests overnight and 30 guests day charter."
         }
       ]
     },
@@ -910,7 +910,7 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "17 knots",
         "Cabins": "2",
         "Guests day charter": "up to 20",
-        "Guests": "Koh Phi Phi 15 maximum",
+        "Guests": "15 maximum (Koh Phi Phi)",
         "Crew": "3",
         "Home port": "Chalong Pier, Phuket"
       },
@@ -940,7 +940,7 @@ window.LC_KNOWLEDGE = {
         "max": null
       },
       "guests": {
-        "raw": "Koh Phi Phi 15 maximum",
+        "raw": "15 maximum (Koh Phi Phi)",
         "min": 15,
         "max": 15
       },
@@ -955,17 +955,17 @@ window.LC_KNOWLEDGE = {
       "name": "Fountaine Pajot 40",
       "aliases": [
         "Fountaine Pajot 40",
-        "Fountaine Pajot 40 / MY4.S",
+        "Fountaine Pajot 40 / MY 40",
         "fountaine pajot 40"
       ],
       "group": "Power Catamarans",
-      "model": "Fountaine Pajot 40 / MY4.S",
+      "model": "Fountaine Pajot 40 / MY 40",
       "href": "/yachts/fountaine-pajot-40.html",
       "inquiryHref": "/contact?inquiry=Fountaine%20Pajot%2040",
       "facts": {
         "Builder": "Fountaine Pajot",
         "Model": "MY 40",
-        "Year": "of build 2023",
+        "Year": "2023",
         "Type": "power catamaran",
         "Length": "12.2 m",
         "Beam": "6.0 m",
@@ -974,7 +974,7 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "18 knots",
         "Cabins": "3",
         "Crew": "3",
-        "Guests day charter": "10 guests",
+        "Guests day charter": "10",
         "Home port": "Phuket Yacht Haven Marina"
       },
       "specs": "Builder Fountaine Pajot. Model MY 40. Year of build 2023. Type power catamaran. Length overall 12.2 m. Beam 6.0 m. Draft 1.1 m. Engines 2 x Volvo IPS. Cruising speed 18 knots. Cabins 3. Crew 3. Day charter capacity 10 guests. Home port Phuket Yacht Haven Marina.",
@@ -996,7 +996,7 @@ window.LC_KNOWLEDGE = {
       "hasCabins": true,
       "overnight": false,
       "guestsDay": {
-        "raw": "10 guests",
+        "raw": "10",
         "min": 10,
         "max": 10
       },
@@ -1029,7 +1029,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/galileo.html",
       "inquiryHref": "/contact?inquiry=Galileo",
       "facts": {
-        "Year": "Build / refit 2011 / 2023",
+        "Year": "2011 / 2023",
         "Type": "superyacht",
         "Length": "55.7 m",
         "Beam": "10.3 m",
@@ -1093,7 +1093,7 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Riviera",
         "Model": "58 Sports Motor Yacht",
-        "Year": "built 2015",
+        "Year": "2015",
         "Refit": "2022",
         "Length": "17.60 m",
         "Beam": "5.01 m",
@@ -1103,7 +1103,7 @@ window.LC_KNOWLEDGE = {
         "Cabins": "3",
         "Guests day charter": "12",
         "Guests overnight": "4",
-        "Guests": "in the standard package 8",
+        "Guests": "8 in the standard package",
         "Home port": "Ao Po Grand Marina",
         "Flag": "Thailand"
       },
@@ -1113,7 +1113,7 @@ window.LC_KNOWLEDGE = {
         "Overnight"
       ],
       "included": [
-        "Rates are quoted per charter, not per guest, and include value added Builder Riviera"
+        "Rates are quoted per charter, not per guest, and include value added tax."
       ],
       "note": null,
       "length": "17.60 m",
@@ -1135,7 +1135,7 @@ window.LC_KNOWLEDGE = {
         "max": 4
       },
       "guests": {
-        "raw": "in the standard package 8",
+        "raw": "8 in the standard package",
         "min": 8,
         "max": 8
       },
@@ -1147,7 +1147,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Listed in Best Sellers as Riviera 525 SUV, 17.68 m, 12 guests, 3 cabins, 10 kn. The 2026 vessel brochure lists Happy Ours as Riviera 58 Sports Motor Yacht, 17.60 m."
+          "summary": "Listed in Best Sellers as Riviera 525 SUV, 17.68 m, 12 guests, 3 cabins, 10 kn. The 2026 vessel specifications list Happy Ours as Riviera 58 Sports Motor Yacht, 17.60 m."
         }
       ]
     },
@@ -1164,7 +1164,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/hype-55.html",
       "inquiryHref": "/contact?inquiry=Hype%2055",
       "facts": {
-        "Year": "Build 2009",
+        "Year": "2009",
         "Type": "motor yacht",
         "Length": "16.70 m",
         "Beam": "4.80 m",
@@ -1175,7 +1175,7 @@ window.LC_KNOWLEDGE = {
         "Guests day charter": "20",
         "Guests overnight": "6"
       },
-      "specs": "Build 2009. Type motor yacht. Length 16.70 m. Beam 4.80 m. Draft 1.00 m. Engines 2 x 700 hp. Cruising speed 20-26 knots. Cabins 3. Guests day charter 20. Guests overnight 6. Page 3: Integrity 55.",
+      "specs": "Build 2009. Type motor yacht. Length 16.70 m. Beam 4.80 m. Draft 1.00 m. Engines 2 x 700 hp. Cruising speed 20-26 knots. Cabins 3. Guests day charter 20. Guests overnight 6. Integrity 55.",
       "durations": [
         "Half day",
         "Full day",
@@ -1226,7 +1226,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/hype-86.html",
       "inquiryHref": "/contact?inquiry=Hype%2086",
       "facts": {
-        "Year": "Build 2026",
+        "Year": "2026",
         "Builder": "Hype Shipyard",
         "Type": "power catamaran",
         "Length": "26.25 m",
@@ -1290,7 +1290,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/jawsss.html",
       "inquiryHref": "/contact?inquiry=Jawsss",
       "facts": {
-        "Builder": "and model Activa 5800",
+        "Builder": "Activa 5800",
         "Year": "2013",
         "Refit": "2021",
         "Type": "motor yacht, flybridge",
@@ -1307,7 +1307,7 @@ window.LC_KNOWLEDGE = {
         "Crew": "3",
         "Home port": "Royal Phuket Marina"
       },
-      "specs": "Builder and model Activa 5800. Year 2013. Refit 2021. Type motor yacht, flybridge. Length overall 18.60 m. Beam 5.80 m. Engines 2 x John Deere D-12, 775 hp each. Cruising speed 12 knots. Maximum speed 15 knots. Cabins 3. Berths 6. Guests overnight 6. Guests day charter 12. Bathrooms 2. Crew 3. Home port Royal Phuket Marina.",
+      "specs": "Model Activa 5800. Year 2013. Refit 2021. Type motor yacht, flybridge. Length overall 18.60 m. Beam 5.80 m. Engines 2 x John Deere D-12, 775 hp each. Cruising speed 12 knots. Maximum speed 15 knots. Cabins 3. Berths 6. Guests overnight 6. Guests day charter 12. Bathrooms 2. Crew 3. Home port Royal Phuket Marina.",
       "durations": [
         "Full day",
         "Overnight"
@@ -1367,7 +1367,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Jelly%20Bear",
       "facts": {
         "Builder": "Princess Yachts",
-        "Year": "Build 2010",
+        "Year": "2010",
         "Refit": "2023",
         "Type": "flybridge motor yacht",
         "Length": "13.41 m",
@@ -1491,7 +1491,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/leopard-40.html",
       "inquiryHref": "/contact?inquiry=Leopard%2040",
       "facts": {
-        "Year": "Build 2023",
+        "Year": "2023",
         "Type": "power catamaran",
         "Model": "Leopard 40",
         "Length": "12.19 m",
@@ -1560,7 +1560,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/leopard-53.html",
       "inquiryHref": "/contact?inquiry=Leopard%2053",
       "facts": {
-        "Year": "Build 2015",
+        "Year": "2015",
         "Builder": "Leopard Catamarans",
         "Type": "power catamaran",
         "Length": "16.19 m",
@@ -1628,7 +1628,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Luxury%20Speedboat",
       "facts": {
         "Type": "sport cruiser",
-        "Year": "built 2024",
+        "Year": "2024",
         "Length": "12.8 m, 42 ft",
         "Engines": "2 x Suzuki outboard, 600 hp",
         "Cruising speed": "30 knots",
@@ -1760,7 +1760,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Mami%20Wata",
       "facts": {
         "Builder": "Halvorsen, Sydney",
-        "Year": "of build 1954",
+        "Year": "1954",
         "Refit": "2023",
         "Type": "classic timber motor cruiser",
         "Length": "15.34 m",
@@ -1817,7 +1817,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Halvorsen, 1954, 15.34 m, 2 cabins, 10 kn. Best Sellers lists 8 guests. The 2026 brochure lists 6 guests overnight and 12 guests day charter."
+          "summary": "Halvorsen, 1954, 15.34 m, 2 cabins, 10 kn. Best Sellers lists 8 guests. The 2026 specifications list 6 guests overnight and 12 guests day charter."
         }
       ]
     },
@@ -1835,7 +1835,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Mandala",
       "facts": {
         "Builder": "Azimut Yachts",
-        "Year": "Build 2007",
+        "Year": "2007",
         "Type": "motor yacht",
         "Length": "21.6 m",
         "Beam": "5.4 m",
@@ -1896,7 +1896,7 @@ window.LC_KNOWLEDGE = {
       "href": "/yachts/mayavee.html",
       "inquiryHref": "/contact?inquiry=Mayavee",
       "facts": {
-        "Year": "Build 2012",
+        "Year": "2012",
         "Refit": "2021",
         "Type": "motor yacht",
         "Length": "18.61 m",
@@ -1963,7 +1963,7 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Monte Carlo Yachts",
         "Model": "MCY 86",
-        "Year": "built 2015",
+        "Year": "2015",
         "Type": "motor yacht",
         "Length": "26.3 m",
         "Beam": "6.55 m",
@@ -2027,16 +2027,16 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Length": "96.9 ft / 29.5 m",
         "Beam": "21.4 ft / 6.5 m",
-        "Year": "Built 2007",
+        "Year": "2007",
         "Refit": "2016",
         "Maximum speed": "15 knots",
         "Cabins": "4",
         "Guests overnight": "8",
         "Guests day charter": "22",
         "Crew": "7",
-        "Home port": "Embarkation Ao Po Marina, Phuket"
+        "Home port": "Ao Po Marina, Phuket"
       },
-      "specs": "Length 96.9 ft / 29.5 m. Beam 21.4 ft / 6.5 m. Displacement 90 tons. Built 2007. Refit 2016. Maximum speed 15 knots. Cabins 4. Guests overnight 8. Guests day charter 22. Crew 7. Embarkation Ao Po Marina, Phuket. Cover: 96.9 ft motor yacht, 4 cabins, 8 guests overnight, crew of 7.",
+      "specs": "Length 96.9 ft / 29.5 m. Beam 21.4 ft / 6.5 m. Displacement 90 tons. Built 2007. Refit 2016. Maximum speed 15 knots. Cabins 4. Guests overnight 8. Guests day charter 22. Crew 7. Embarkation Ao Po Marina, Phuket. 96.9 ft motor yacht, 4 cabins, 8 guests overnight, crew of 7.",
       "durations": [
         "Full day",
         "Overnight"
@@ -2046,7 +2046,7 @@ window.LC_KNOWLEDGE = {
       "length": "96.9 ft / 29.5 m",
       "lengthM": 29.5,
       "type": "",
-      "homePort": "Embarkation Ao Po Marina, Phuket",
+      "homePort": "Ao Po Marina, Phuket",
       "cabins": "4",
       "cabinCount": 4,
       "hasCabins": true,
@@ -2090,7 +2090,7 @@ window.LC_KNOWLEDGE = {
         "Builder": "Nautitech",
         "Model": "Open 40",
         "Type": "sailing catamaran",
-        "Year": "built 2016",
+        "Year": "2016",
         "Length": "11.98 m",
         "Beam": "6.91 m",
         "Draft": "1.35 m",
@@ -2102,7 +2102,7 @@ window.LC_KNOWLEDGE = {
         "Crew": "3",
         "Home port": "Ao Po Grand Marina"
       },
-      "specs": "Builder Nautitech. Model Open 40. Type sailing catamaran. Year built 2016. Length overall 11.98 m. Beam 6.91 m. Draft 1.35 m. Engines 2 x 30 hp. Cruising speed 7 knots. Cabins 4 (3 guest, 1 crew). Guest berths 6. Bathrooms 2. Crew 3. Home port Ao Po Grand Marina. Text: 6 guests overnight in 3 cabins. Up to 14 guests on a day charter.",
+      "specs": "Builder Nautitech. Model Open 40. Type sailing catamaran. Year built 2016. Length overall 11.98 m. Beam 6.91 m. Draft 1.35 m. Engines 2 x 30 hp. Cruising speed 7 knots. Cabins 4 (3 guest, 1 crew). Guest berths 6. Bathrooms 2. Crew 3. Home port Ao Po Grand Marina. 6 guests overnight in 3 cabins. Up to 14 guests on a day charter.",
       "durations": [
         "Full day",
         "Overnight"
@@ -2152,7 +2152,7 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Nimbus Boats",
         "Model": "T11",
-        "Year": "of build 2022",
+        "Year": "2022",
         "Type": "day boat",
         "Length": "11.88 m",
         "Beam": "3.49 m",
@@ -2171,7 +2171,7 @@ window.LC_KNOWLEDGE = {
         "Overnight"
       ],
       "included": [
-        "Lunch on board, full board on overnight charters Cancellation and curtailment insurance"
+        "Lunch on board, full board on overnight charters. Cancellation and curtailment insurance"
       ],
       "note": null,
       "length": "11.88 m",
@@ -2224,8 +2224,8 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Princess Yachts, United Kingdom",
         "Model": "Princess 65 Flybridge",
-        "Year": "built 2003",
-        "Refit": "full refit 2026",
+        "Year": "2003",
+        "Refit": "2026",
         "Length": "65 ft / 20.00 m",
         "Beam": "5.09 m",
         "Draft": "1.63 m",
@@ -2236,7 +2236,7 @@ window.LC_KNOWLEDGE = {
         "Guests day charter": "20",
         "Home port": "Ao Po Grand Marina"
       },
-      "specs": "Builder Princess Yachts, United Kingdom. Model Princess 65 Flybridge. Year built 2003. Refit full refit 2026. Length overall 65 ft / 20.00 m. Beam 5.09 m. Draft 1.63 m. Cruising speed 15 knots. Maximum speed 30 knots. Cabins 3. Guests overnight 6. Guests day charter 20. Home port Ao Po Grand Marina.",
+      "specs": "Builder Princess Yachts, United Kingdom. Model Princess 65 Flybridge. Year built 2003. Refit 2026. Length overall 65 ft / 20.00 m. Beam 5.09 m. Draft 1.63 m. Cruising speed 15 knots. Maximum speed 30 knots. Cabins 3. Guests overnight 6. Guests day charter 20. Home port Ao Po Grand Marina.",
       "durations": [
         "Full day",
         "Overnight"
@@ -2286,7 +2286,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Panakeia",
       "facts": {
         "Builder": "Astondoa Yachts",
-        "Year": "Built 2008",
+        "Year": "2008",
         "Refit": "2025",
         "Length": "45.5 m",
         "Beam": "8.6 m",
@@ -2351,13 +2351,13 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Type": "power catamaran",
         "Builder": "Custom",
-        "Year": "of build 2025",
+        "Year": "2025",
         "Length": "15.00 m (50 ft)",
         "Beam": "5.52 m",
         "Draft": "1.30 m",
         "Engines": "2 x 300 hp outboard",
         "Cruising speed": "17 knots",
-        "Cabins": "Cabin 1",
+        "Cabins": "1",
         "Bathrooms": "1",
         "Guests day charter": "20",
         "Home port": "Ao Po Grand Marina"
@@ -2373,7 +2373,7 @@ window.LC_KNOWLEDGE = {
       "lengthM": 15.0,
       "type": "power catamaran",
       "homePort": "Ao Po Grand Marina",
-      "cabins": "Cabin 1",
+      "cabins": "1",
       "cabinCount": 1,
       "hasCabins": true,
       "overnight": false,
@@ -2412,7 +2412,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Princess%20Ariel",
       "facts": {
         "Model": "Princess 78 Motor Yacht",
-        "Year": "built 2011",
+        "Year": "2011",
         "Refit": "2023",
         "Length": "24.10 m",
         "Beam": "5.97 m",
@@ -2474,7 +2474,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Princess%20F55",
       "facts": {
         "Builder": "Princess Yachts",
-        "Year": "Build 2019",
+        "Year": "2019",
         "Type": "motor yacht",
         "Length": "17.6 m",
         "Beam": "4.88 m",
@@ -2482,7 +2482,7 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "20 knots",
         "Cabins": "3",
         "Guests day charter": "8",
-        "Home port": "Berth Phuket Boat Lagoon"
+        "Home port": "Phuket Boat Lagoon"
       },
       "specs": "Builder Princess Yachts. Build 2019. Type motor yacht. Length overall 17.6 m. Beam 4.88 m. Draft 1.49 m. Cruising speed 20 knots. Cabins 3. Guests day charter 8. Berth Phuket Boat Lagoon.",
       "durations": [
@@ -2493,7 +2493,7 @@ window.LC_KNOWLEDGE = {
       "length": "17.6 m",
       "lengthM": 17.6,
       "type": "motor yacht",
-      "homePort": "Berth Phuket Boat Lagoon",
+      "homePort": "Phuket Boat Lagoon",
       "cabins": "3",
       "cabinCount": 3,
       "hasCabins": true,
@@ -2533,7 +2533,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Princess%20F78",
       "facts": {
         "Builder": "Princess Yachts",
-        "Year": "Build 2012 / Refit 2021",
+        "Year": "2012 / 2021",
         "Type": "motor yacht",
         "Length": "24.1 m",
         "Beam": "5.76 m",
@@ -2667,7 +2667,7 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "20 knots",
         "Cabins": "4",
         "Guests overnight": "8",
-        "Guests": "from 3 nights 6",
+        "Guests": "6 from 3 nights",
         "Guests day charter": "15",
         "Crew": "3 to 4",
         "Home port": "Royal Phuket Marina"
@@ -2700,19 +2700,19 @@ window.LC_KNOWLEDGE = {
         "max": 8
       },
       "guests": {
-        "raw": "from 3 nights 6",
-        "min": 3,
-        "max": 3
+        "raw": "6 from 3 nights",
+        "min": 6,
+        "max": 6
       },
       "berths": null,
       "guestsMax": 15,
-      "guestsMin": 3,
+      "guestsMin": 6,
       "catamaran": false,
       "price": "Price on request",
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Princess S72. Best Sellers notes specifications to follow. The yacht page uses the 2026 brochure."
+          "summary": "Princess S72. Best Sellers notes specifications to follow. The yacht page uses the 2026 specifications."
         }
       ]
     },
@@ -2739,7 +2739,7 @@ window.LC_KNOWLEDGE = {
         "Cruising speed": "16 knots",
         "Cabins": "4",
         "Guests overnight": "8",
-        "Guests": "cruising 20",
+        "Guests": "20 cruising",
         "Home port": "Ao Po Grand, Phuket"
       },
       "specs": "Builder Princess Yachts. Model 78 Motor Yacht. Refit 2021. Length overall 24.1 m. Beam 5.76 m. Draft 1.7 m. Engines 2 x Caterpillar. Cruising speed 16 knots. Cabins 4. Guests overnight 8. Guests cruising 20. Home marina Ao Po Grand, Phuket.",
@@ -2768,7 +2768,7 @@ window.LC_KNOWLEDGE = {
         "max": 8
       },
       "guests": {
-        "raw": "cruising 20",
+        "raw": "20 cruising",
         "min": 20,
         "max": 20
       },
@@ -2792,7 +2792,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Princess%20V39",
       "facts": {
         "Builder": "Princess Yachts",
-        "Year": "Built 2015",
+        "Year": "2015",
         "Length": "12.98 m",
         "Beam": "3.81 m",
         "Draft": "1.02 m",
@@ -2853,7 +2853,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Sambuca",
       "facts": {
         "Builder": "Grand Banks",
-        "Year": "/ refit 2001 / 2021",
+        "Year": "2001 / 2021",
         "Length": "16.15 m, 53 ft",
         "Beam": "6.00 m",
         "Draft": "1.50 m",
@@ -2922,7 +2922,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Sanook",
       "facts": {
         "Model": "Princess 23 m",
-        "Year": "Built 2006, renovated 2022",
+        "Year": "2006, renovated 2022",
         "Length": "23 m",
         "Beam": "6 m",
         "Cruising speed": "15-23 knots",
@@ -2983,11 +2983,11 @@ window.LC_KNOWLEDGE = {
         "Length": "16.7 m, 55 ft",
         "Cruising speed": "7 knots",
         "Engines": "Yanmar",
-        "Guests": "included in rate 20, supplement noted",
+        "Guests": "20 included; additional guests by supplement",
         "Bathrooms": "2",
         "Home port": "Ao Po Grand Marina"
       },
-      "specs": "Builder Custom. Type sailing catamaran. Length 16.7 m, 55 ft. Cruising speed 7 knots. Engines Yanmar. Guests included in rate 20, supplement noted. Bathrooms 2. Charter window 09:00 to 19:00. Home marina Ao Po Grand Marina.",
+      "specs": "Builder Custom. Type sailing catamaran. Length 16.7 m, 55 ft. Cruising speed 7 knots. Engines Yanmar. Guests 20 included; additional guests by supplement. Bathrooms 2. Charter window 09:00 to 19:00. Home marina Ao Po Grand Marina.",
       "durations": [
         "Sunset cruise",
         "Half day",
@@ -3014,7 +3014,7 @@ window.LC_KNOWLEDGE = {
         "max": null
       },
       "guests": {
-        "raw": "included in rate 20, supplement noted",
+        "raw": "20 included; additional guests by supplement",
         "min": 20,
         "max": 20
       },
@@ -3042,7 +3042,7 @@ window.LC_KNOWLEDGE = {
         "Refit": "2025",
         "Length": "39.63 m",
         "Beam": "7.93 m",
-        "Draft": "maximum 2.10 m",
+        "Draft": "2.10 m maximum",
         "Cruising speed": "10-12 kn",
         "Maximum speed": "20 kn",
         "Cabins": "5, configuration 3 double, 2 twin",
@@ -3087,7 +3087,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Westport 130. Best Sellers lists 39.62 m, 10 guests, 5 cabins, 24 kn. The 2026 brochure lists length overall 39.63 m."
+          "summary": "Westport 130. Best Sellers lists 39.62 m, 10 guests, 5 cabins, 24 kn. The 2026 specifications list length overall 39.63 m."
         }
       ]
     },
@@ -3105,7 +3105,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Sea%20Princess",
       "facts": {
         "Model": "Defever 49",
-        "Year": "Built 1983",
+        "Year": "1983",
         "Refit": "2019",
         "Cabins": "3",
         "Berths": "6",
@@ -3234,7 +3234,7 @@ window.LC_KNOWLEDGE = {
         "Engines": "2 x Cummins 850 hp",
         "Cruising speed": "10 knots",
         "Guests": "up to 150",
-        "Bathrooms": "Heads 6"
+        "Bathrooms": "6"
       },
       "specs": "Model power catamaran. Length 34 m. Draught 1.6 m. Engines 2 x Cummins 850 hp. Cruising speed 10 knots. Guests up to 150. Decks main deck and sun deck. Bars 2. Heads 6.",
       "durations": [
@@ -3289,7 +3289,7 @@ window.LC_KNOWLEDGE = {
       "facts": {
         "Builder": "Sunseeker",
         "Type": "motor yacht, flybridge",
-        "Refit": "ted 2022",
+        "Refit": "2022",
         "Length": "19.61 m",
         "Beam": "5.00 m",
         "Engines": "2 x Caterpillar 900 hp",
@@ -3348,19 +3348,19 @@ window.LC_KNOWLEDGE = {
       "slug": "siam-princess",
       "name": "Siam Princess",
       "aliases": [
-        "Defever 70",
+        "King Yachts Sea Ranger 70",
         "Siam Princess",
         "siam princess"
       ],
       "group": "Party & Group Boats",
-      "model": "Defever 70",
+      "model": "King Yachts Sea Ranger 70",
       "href": "/yachts/siam-princess.html",
       "inquiryHref": "/contact?inquiry=Siam%20Princess",
       "facts": {
         "Builder": "King Yachts",
         "Type": "Sea Ranger motor yacht",
         "Length": "70 ft, 21.3 m",
-        "Year": "built 1986",
+        "Year": "1986",
         "Engines": "2 x 390 hp Caterpillar",
         "Cruising speed": "9 to 10 knots",
         "Cabins": "4",
@@ -3409,22 +3409,22 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Defever 70, 21.3 m, 50 guests, 4 cabins, 8 kn."
+          "summary": "King Yachts Sea Ranger 70, 21.3 m, 50 guests, 4 cabins, 8 kn."
         }
       ]
     },
     {
       "slug": "silent-world",
-      "name": "Silent World",
+      "name": "Silentworld",
       "aliases": [
         "Astilleros M.Cies steel yacht",
-        "Silent World",
+        "Silentworld",
         "silent world"
       ],
       "group": "Superyachts",
       "model": "Astilleros M.Cies steel yacht",
       "href": "/yachts/silent-world.html",
-      "inquiryHref": "/contact?inquiry=Silent%20World",
+      "inquiryHref": "/contact?inquiry=Silentworld",
       "facts": {
         "Builder": "Astilleros M.Cies",
         "Year": "2006, refit 2023",
@@ -3485,7 +3485,7 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Sir%20William",
       "facts": {
         "Length": "13.7 m / 45 ft",
-        "Year": "built 2026",
+        "Year": "2026",
         "Cruising speed": "25 knots",
         "Engines": "2 x Honda 350 hp V8 outboards",
         "Guests day charter": "10",
@@ -3594,7 +3594,7 @@ window.LC_KNOWLEDGE = {
       "packageNotes": [
         {
           "collection": "bestSellers",
-          "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 brochure lists guests overnight 12."
+          "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 specifications list guests overnight 12."
         },
         {
           "collection": "signature",
@@ -3683,14 +3683,14 @@ window.LC_KNOWLEDGE = {
         "Model": "Manhattan flybridge",
         "Length": "19.70 m (65 ft)",
         "Beam": "5.30 m",
-        "Cruising speed": "18 knots cruising, 25 maximum",
+        "Cruising speed": "18 knots cruising, 25 knots maximum",
         "Cabins": "3",
         "Guests day charter": "17",
         "Guests overnight": "6",
         "Crew": "3",
         "Home port": "Ao Po Grand Marina, Phuket"
       },
-      "specs": "Builder Sunseeker. Model Manhattan flybridge. Length 19.70 m (65 ft). Beam 5.30 m. Speed 18 knots cruising, 25 maximum. Cabins 3. Layout master, VIP, twin. Day charter guests 17. Overnight guests 6. Crew 3. Tender 40 hp. Home port Ao Po Grand Marina, Phuket. Page 3: built in 2009 and refitted in 2025.",
+      "specs": "Builder Sunseeker. Model Manhattan flybridge. Length 19.70 m (65 ft). Beam 5.30 m. Speed 18 knots cruising, 25 maximum. Cabins 3. Layout master, VIP, twin. Day charter guests 17. Overnight guests 6. Crew 3. Tender 40 hp. Home port Ao Po Grand Marina, Phuket. Built in 2009 and refitted in 2025.",
       "durations": [
         "Full day",
         "Overnight"
@@ -3799,13 +3799,13 @@ window.LC_KNOWLEDGE = {
       "inquiryHref": "/contact?inquiry=Zodiac%20Medline%209",
       "facts": {
         "Builder": "Zodiac",
-        "Year": "Build 2022",
+        "Year": "2022",
         "Type": "RIB",
         "Length": "8.84 m / 29 ft",
         "Cruising speed": "30 knots",
         "Guests day charter": "10",
         "Crew": "2",
-        "Bathrooms": "Day head 1"
+        "Bathrooms": "1 day head"
       },
       "specs": "Builder Zodiac. Build 2022. Type RIB. Length 8.84 m / 29 ft. Cruising speed 30 knots. Guests day charter 10. Crew 2. Day head 1.",
       "durations": [
@@ -3897,7 +3897,7 @@ window.LC_KNOWLEDGE = {
       {
         "name": "Happy Ours",
         "href": "/yachts/happy-ours.html",
-        "summary": "Listed in Best Sellers as Riviera 525 SUV, 17.68 m, 12 guests, 3 cabins, 10 kn. The 2026 vessel brochure lists Happy Ours as Riviera 58 Sports Motor Yacht, 17.60 m.",
+        "summary": "Listed in Best Sellers as Riviera 525 SUV, 17.68 m, 12 guests, 3 cabins, 10 kn. The 2026 vessel specifications list Happy Ours as Riviera 58 Sports Motor Yacht, 17.60 m.",
         "price": "Price on request"
       },
       {
@@ -3915,43 +3915,43 @@ window.LC_KNOWLEDGE = {
       {
         "name": "Siam Princess",
         "href": "/yachts/siam-princess.html",
-        "summary": "Defever 70, 21.3 m, 50 guests, 4 cabins, 8 kn.",
+        "summary": "King Yachts Sea Ranger 70, 21.3 m, 50 guests, 4 cabins, 8 kn.",
         "price": "Price on request"
       },
       {
         "name": "Aria Blue",
         "href": "/yachts/aria-blue.html",
-        "summary": "Riva Dolcevita. Best Sellers lists 22.0 m, 12 guests, 3 cabins, 17 kn. The 2026 brochure lists length overall 21.34 m / 70 ft, 6 guests overnight and 16 guests day charter.",
+        "summary": "Riva Dolcevita. Best Sellers lists 22.0 m, 12 guests, 3 cabins, 17 kn. The 2026 specifications list length overall 21.34 m / 70 ft, 6 guests overnight and 16 guests day charter.",
         "price": "Price on request"
       },
       {
         "name": "Kati S",
         "href": "/yachts/princess-s72.html",
-        "summary": "Princess S72. Best Sellers notes specifications to follow. The yacht page uses the 2026 brochure.",
+        "summary": "Princess S72. Best Sellers notes specifications to follow. The yacht page uses the 2026 specifications.",
         "price": "Price on request"
       },
       {
         "name": "For Your Eyes Only",
         "href": "/yachts/for-your-eyes-only.html",
-        "summary": "Astondoa 102. Best Sellers lists 31.8 m, 16 guests, 4 cabins, 12 kn. The 2026 brochure lists length overall 31.45 m, 10 guests overnight and 30 guests day charter.",
+        "summary": "Astondoa 102. Best Sellers lists 31.8 m, 16 guests, 4 cabins, 12 kn. The 2026 specifications list length overall 31.45 m, 10 guests overnight and 30 guests day charter.",
         "price": "Price on request"
       },
       {
         "name": "Sea Bear",
         "href": "/yachts/sea-bear.html",
-        "summary": "Westport 130. Best Sellers lists 39.62 m, 10 guests, 5 cabins, 24 kn. The 2026 brochure lists length overall 39.63 m.",
+        "summary": "Westport 130. Best Sellers lists 39.62 m, 10 guests, 5 cabins, 24 kn. The 2026 specifications list length overall 39.63 m.",
         "price": "Price on request"
       },
       {
         "name": "Song of Songs",
         "href": "/yachts/song-of-songs.html",
-        "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 brochure lists guests overnight 12.",
+        "summary": "Asteria 142, 42.27 m, 16 guests, 6 cabins, 12 kn on the Best Sellers list. The 2026 specifications list guests overnight 12.",
         "price": "Price on request"
       },
       {
         "name": "Mami Wata",
         "href": "/yachts/mami-wata.html",
-        "summary": "Halvorsen, 1954, 15.34 m, 2 cabins, 10 kn. Best Sellers lists 8 guests. The 2026 brochure lists 6 guests overnight and 12 guests day charter.",
+        "summary": "Halvorsen, 1954, 15.34 m, 2 cabins, 10 kn. Best Sellers lists 8 guests. The 2026 specifications list 6 guests overnight and 12 guests day charter.",
         "price": "Price on request"
       },
       {
@@ -3963,7 +3963,7 @@ window.LC_KNOWLEDGE = {
       {
         "name": "Aventure",
         "href": "/yachts/aventure.html",
-        "summary": "Classic Ketch, 29.0 m, 3 cabins, 8 kn. Best Sellers lists 10 guests. The 2026 brochure lists 7 guests overnight.",
+        "summary": "Classic Ketch, 29.0 m, 3 cabins, 8 kn. Best Sellers lists 10 guests. The 2026 specifications list 7 guests overnight.",
         "price": "Price on request"
       }
     ],
@@ -4018,7 +4018,7 @@ window.LC_KNOWLEDGE = {
     "itineraryNote": "Departure times may depend on tides. Weather and sea conditions cannot be guaranteed.",
     "intro": "Best Sellers and Signature yachts, plus named routes from the charter collection. Every package is price on request.",
     "signatureNote": "Weekly signature yachts. All inclusive arrangements cover the vessel, her crew and standard cruising within the stated area. Arrangements quoted plus expenses are exclusive of fuel, provisioning, port and marina fees and similar running costs, normally settled through an Advance Provisioning Allowance.",
-    "bestSellersNote": "Guest numbers below are day-charter capacity as listed for the Best Sellers collection. Where a 2026 vessel brochure gives a different figure, the yacht page uses the brochure."
+    "bestSellersNote": "Guest numbers below are day-charter capacity as listed for the Best Sellers collection. Where 2026 vessel specifications give a different figure, the yacht page uses those specifications."
   },
   "destinations": {
     "intro": "Seasons, marinas, and named day and overnight routes in the Phuket cruising guide.",
@@ -4077,7 +4077,7 @@ window.LC_KNOWLEDGE = {
           "5D/4N Andaman Ascent",
           "Andaman Dreams, one way to Koh Lanta, 4 to 6 days",
           "South to Koh Lipe, 6D/5N and 8D/7N",
-          "Fifteen days, Unseen Andaman"
+          "15 days, Unseen Andaman"
         ]
       },
       {
@@ -4094,7 +4094,7 @@ window.LC_KNOWLEDGE = {
       {
         "title": "Park access",
         "paragraphs": [
-          "National park fees are charged per person per day, so an overnight inside a park counts as two days. Fees for Surin, Lanta, Tarutao and Phetra are set by each park. Fees are payable locally."
+          "National park fees are charged per person per day, so an overnight inside a park counts as 2 days. Fees for Surin, Lanta, Tarutao and Phetra are set by each park. Fees are payable locally."
         ],
         "items": []
       }
@@ -4117,7 +4117,7 @@ window.LC_KNOWLEDGE = {
         "items": [
           "Sublue Swii, Sublue Tini and Sublue Navbow, per day 09:00-17:00",
           "iAqua underwater scooter, with instructor available",
-          "E-Foil, one, two or three boards, per day",
+          "E-Foil, 1, 2 or 3 boards, per day",
           "JetSurf JetFly, per charter day",
           "Wakesurf, Moomba Mojo blue and orange"
         ]

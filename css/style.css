@@ -1601,6 +1601,13 @@ button, input, textarea {
   transform: translateY(6px);
 }
 
+/* Home hero CTA sits in the same corner; lift only the launcher. */
+@media (min-width: 769px) {
+  body:has(.hero) .lc-concierge-launcher {
+    bottom: 112px;
+  }
+}
+
 .lc-concierge-drawer {
   position: fixed;
   right: 24px;
