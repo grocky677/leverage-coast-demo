@@ -2250,9 +2250,12 @@ button, input, textarea {
 
 @media (max-width: 809px) {
   .fleet-page,
-  .yacht-detail,
+  .yacht-detail {
+    padding: 48px 20px 160px;
+  }
+
   .editorial-page {
-    padding: 48px 20px 80px;
+    padding: 112px 20px 160px;
   }
 
   .fleet-grid,
